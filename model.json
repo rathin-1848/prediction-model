@@ -1,0 +1,18 @@
+{
+  "model_type": "handwritten_linear_regression_gradient_descent",
+  "feature_names": [
+    "Study Hours",
+    "Attendance (%)",
+    "Previous Marks"
+  ],
+  "weights": [
+    0.1894409201703753,
+    0.3376333193550212,
+    0.6085538889091796
+  ],
+  "bias": -0.013546028477707943,
+  "training_samples": 8,
+  "total_examples": 10,
+  "learning_rate": 1e-05,
+  "epochs": 10000
+}
