@@ -126,8 +126,6 @@ This project is developed for educational and experimental purposes. Predicted m
 **Rathin Baidya**
 
 B.Tech CSE (Artificial Intelligence & Machine Learning)  
-Brainware University  
-Founder of Paradox Orbit
 
 ---
 
